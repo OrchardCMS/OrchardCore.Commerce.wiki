@@ -1,5 +1,7 @@
 Those parts and fields implement the basic building blocks for products that can't be found in the core parts provided by Orchard Core itself. The parts should apply the single responsibility principle, for easier composition.
 
+> [Discussion link](https://github.com/OrchardCMS/OrchardCore.Commerce/issues/5)
+
 ## Product part
 
 This is largely a marker part, used primarily to identify a content type as a product. Its only property is:
